@@ -186,8 +186,8 @@ const ContentPT = () => (
       <p className="text-muted-foreground text-sm mt-1">CNPJ: 56.202.848/0001-58</p>
       <p className="text-muted-foreground text-sm">
         E-mail:{" "}
-        <a href="mailto:achitsolutions.co@gmail.com" className="text-primary hover:underline">
-          achitsolutions.co@gmail.com
+        <a href="mailto:info@achitsolutions.com" className="text-primary hover:underline">
+          info@achitsolutions.com
         </a>
       </p>
     </div>
@@ -282,8 +282,8 @@ const ContentEN = () => (
       <p className="text-muted-foreground text-sm mt-1">CNPJ: 56.202.848/0001-58</p>
       <p className="text-muted-foreground text-sm">
         Email:{" "}
-        <a href="mailto:achitsolutions.co@gmail.com" className="text-primary hover:underline">
-          achitsolutions.co@gmail.com
+        <a href="mailto:info@achitsolutions.com" className="text-primary hover:underline">
+          info@achitsolutions.com
         </a>
       </p>
     </div>
