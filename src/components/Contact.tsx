@@ -112,10 +112,10 @@ const Contact = () => {
               <div>
                 <h3 className="font-medium mb-1">{t("contact.email.label")}</h3>
                 <a 
-                  href="mailto:achitsolutions.co@gmail.com" 
+                  href="mailto:info@achitsolutions.com" 
                   className="text-sm text-muted-foreground hover:text-primary transition-colors"
                 >
-                  achitsolutions.co@gmail.com
+                  info@achitsolutions.com
                 </a>
               </div>
             </div>
