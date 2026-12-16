@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Database, Workflow, Settings, FileText, GraduationCap, ArrowRight, Link2 } from "lucide-react";
+import { Database, Workflow, Settings, FileText, GraduationCap, ArrowRight, Link2, Headphones, MessageSquare, type LucideIcon } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Button } from "@/components/ui/button";
 import ExpandableCard from "@/components/ExpandableCard";
@@ -8,12 +8,16 @@ import { trackEvent } from "@/lib/gtag";
 const Services = () => {
   const { t } = useLanguage();
 
-  const services = [
+  const services: Service[] = [
     {
-      icon: Database,
-      titleKey: "services.dataeng.title",
-      descKey: "services.dataeng.description",
-      expandKey: "services.dataeng.expand",
+      icon: Headphones,
+      titleKey: "services.support.title",
+      descKey: "services.support.description",
+    },
+    {
+      icon: MessageSquare,
+      titleKey: "services.feedback.title",
+      descKey: "services.feedback.description",
     },
     {
       icon: Link2,
@@ -45,6 +49,12 @@ const Services = () => {
       descKey: "services.workshops.description",
       expandKey: "services.workshops.expand",
     },
+    {
+      icon: Database,
+      titleKey: "services.dataeng.title",
+      descKey: "services.dataeng.description",
+      expandKey: "services.dataeng.expand",
+    },
   ];
 
   return (
@@ -65,16 +75,11 @@ const Services = () => {
           </p>
         </motion.div>
 
-        {/* Service cards - top row 3, bottom row 3 */}
+        {/* Service cards */}
         <div className="max-w-5xl mx-auto">
-          <div className="grid md:grid-cols-3 gap-6 mb-6">
-            {services.slice(0, 3).map((service, index) => (
-              <ServiceCard key={service.titleKey} service={service} index={index} t={t} />
-            ))}
-          </div>
           <div className="grid md:grid-cols-3 gap-6">
-            {services.slice(3).map((service, index) => (
-              <ServiceCard key={service.titleKey} service={service} index={index + 3} t={t} />
+            {services.map((service, index) => (
+              <ServiceCard key={service.titleKey} service={service} index={index} t={t} />
             ))}
           </div>
         </div>
@@ -127,18 +132,16 @@ const Services = () => {
   );
 };
 
-const ServiceCard = ({ service, index, t }: { service: any; index: number; t: (key: string) => string }) => (
-  <motion.div
-    initial={{ opacity: 0, y: 30 }}
-    whileInView={{ opacity: 1, y: 0 }}
-    viewport={{ once: true }}
-    transition={{ duration: 0.5, delay: index * 0.1 }}
-    whileHover={{ y: -5 }}
-    className="glass-card rounded-xl p-6 group"
-  >
-    <ExpandableCard
-      expandedContent={t(service.expandKey)}
-    >
+interface Service {
+  icon: LucideIcon;
+  titleKey: string;
+  descKey: string;
+  expandKey?: string;
+}
+
+const ServiceCard = ({ service, index, t }: { service: Service; index: number; t: (key: string) => string }) => {
+  const content = (
+    <>
       <div className="flex items-start gap-3 mb-4">
         <div className="w-12 h-12 rounded-lg bg-primary/10 border border-primary/20 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
           <service.icon className="w-6 h-6 text-primary" />
@@ -148,8 +151,25 @@ const ServiceCard = ({ service, index, t }: { service: any; index: number; t: (k
       <p className="text-muted-foreground text-sm leading-relaxed">
         {t(service.descKey)}
       </p>
-    </ExpandableCard>
+    </>
+  );
+
+  return (
+  <motion.div
+    initial={{ opacity: 0, y: 30 }}
+    whileInView={{ opacity: 1, y: 0 }}
+    viewport={{ once: true }}
+    transition={{ duration: 0.5, delay: index * 0.1 }}
+    whileHover={{ y: -5 }}
+    className="glass-card rounded-xl p-6 group"
+  >
+    {service.expandKey ? (
+      <ExpandableCard expandedContent={t(service.expandKey)}>
+        {content}
+      </ExpandableCard>
+    ) : content}
   </motion.div>
-);
+  );
+};
 
 export default Services;

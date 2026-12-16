@@ -18,6 +18,20 @@ interface LanguageContextType {
 
 const translations = {
   pt: {
+    "services.support.title": "Operações de Suporte & Bases de Conhecimento",
+    "services.support.description": "Estruturação de fluxos de suporte, centrais de ajuda e documentação com base em dúvidas reais de clientes, para que times e clientes encontrem respostas com mais rapidez.",
+    "services.feedback.title": "Do Feedback do Cliente ao Produto",
+    "services.feedback.description": "Investigação de problemas de clientes e transformação em relatos de bugs, solicitações de melhoria e evidências claras para decisões de produto.",
+    "about.exp.every": "Every — Plataforma de Fintech e RH para Startups (EUA)",
+    "about.areas.every": "Customer Success & Produto | Operações Bancárias e de Folha | Sistemas de Conhecimento",
+    "about.formation.current": "Hoje, também atuo na interseção entre customer success, produto e operações de fintech, com temas como serviços bancários, pagamentos internacionais, folha de pagamento e reembolsos. Investigo casos complexos, conecto clientes aos times de produto e engenharia e transformo dúvidas recorrentes em documentação.",
+    "about.background.product": "Customer Success & Produto",
+    "about.background.fintech": "Fintech & Folha de Pagamento",
+    "tech.tools.product": "Produto & IA",
+    "ai.practice.title": "Na prática",
+    "ai.practice.1": "Investigação de casos de suporte com apoio de IA",
+    "ai.practice.2": "Fluxos reutilizáveis de IA para redigir tickets de produto, com aprovação humana antes de qualquer envio",
+    "tech.tools.product.items": "Linear, Claude",
     // Header
     "nav.services": "Serviços",
     "nav.about": "Sobre",
@@ -101,7 +115,7 @@ const translations = {
     "about.exp.uber": "Uber — Plataforma Global de Mobilidade",
     "about.areas.uber": "Excelência Operacional | Sistemas de Conhecimento | Métricas de Performance",
     "about.exp.ifood": "iFood — Plataforma FoodTech",
-    "about.areas.ifood": "Desenho de Processos | Operações B2B | Estruturação de Métrica",
+    "about.areas.ifood": "Desenho de Processos | Operações B2B | Estruturação de Métricas",
 
     // Tech Stack
     "tech.title1": "Como eu",
@@ -121,7 +135,7 @@ const translations = {
     "tech.tools.automation.items": "Zapier, Webhooks, REST APIs",
     "tech.tools.automation.expand": "Contexto de uso, tipo de automação e cuidado com soluções frágeis. Cada automação é pensada como parte de um sistema maior.",
     "tech.tools.support": "Support & Operations",
-    "tech.tools.support.items": "Zendesk, Intercom, Twilio, SalesForce",
+    "tech.tools.support.items": "Zendesk, Intercom, Twilio, Salesforce, Pylon",
     "tech.tools.support.expand": "Organização de fluxos, visibilidade operacional e suporte como fonte de sinal para decisões de produto e negócio.",
     "tech.tools.data": "Data & Analytics",
     "tech.tools.data.items": "BigQuery, Mixpanel, Google Sheets, Looker Studio",
@@ -174,6 +188,20 @@ const translations = {
     "footer.closing": "Independentemente do formato do projeto, nosso papel é ajudar a organizar complexidade com método, clareza e responsabilidade."
   },
   en: {
+    "services.support.title": "Support Operations & Knowledge Bases",
+    "services.support.description": "Structuring support workflows, help centers and documentation based on real customer questions, so teams and customers find answers faster.",
+    "services.feedback.title": "Customer Feedback to Product",
+    "services.feedback.description": "Investigating customer issues and turning them into clear bug reports, improvement requests and evidence for product decisions.",
+    "about.exp.every": "Every — Fintech & HR Platform for Startups (US)",
+    "about.areas.every": "Customer Success & Product | Banking & Payroll Operations | Knowledge Systems",
+    "about.formation.current": "Today, I also work at the intersection of customer success, product and fintech operations, covering banking, international payments, payroll and reimbursements. I investigate complex cases, connect customers with product and engineering teams, and turn recurring questions into documentation.",
+    "about.background.product": "Customer Success & Product",
+    "about.background.fintech": "Fintech & Payroll",
+    "tech.tools.product": "Product & AI",
+    "ai.practice.title": "In practice",
+    "ai.practice.1": "AI-assisted investigation of support cases",
+    "ai.practice.2": "Reusable AI workflows for drafting product tickets, with human approval before anything is submitted",
+    "tech.tools.product.items": "Linear, Claude",
     // Header
     "nav.services": "Services",
     "nav.about": "About",
@@ -277,7 +305,7 @@ const translations = {
     "tech.tools.automation.items": "Zapier, Webhooks, REST APIs",
     "tech.tools.automation.expand": "Context of use, type of automation, and care with fragile solutions. Each automation is designed as part of a larger system.",
     "tech.tools.support": "Support & Operations",
-    "tech.tools.support.items": "Zendesk, Intercom, Twilio, SalesForce",
+    "tech.tools.support.items": "Zendesk, Intercom, Twilio, Salesforce, Pylon",
     "tech.tools.support.expand": "Flow organization, operational visibility, and support as a signal source for product and business decisions.",
     "tech.tools.data": "Data & Analytics",
     "tech.tools.data.items": "BigQuery, Mixpanel, Google Sheets, Looker Studio",

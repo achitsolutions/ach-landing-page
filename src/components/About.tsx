@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Linkedin, BookOpen, Eye, Code2, GraduationCap } from "lucide-react";
+import { Linkedin, BookOpen, Eye, Code2, GraduationCap, MessageSquare, Landmark } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import ExpandableCard from "@/components/ExpandableCard";
 
@@ -7,6 +7,7 @@ const About = () => {
   const { language, t } = useLanguage();
 
   const experiences = [
+    { companyKey: "about.exp.every", areasKey: "about.areas.every" },
     { companyKey: "about.exp.onelocal", areasKey: "about.areas.onelocal" },
     { companyKey: "about.exp.quintoandar", areasKey: "about.areas.quintoandar" },
     { companyKey: "about.exp.99", areasKey: "about.areas.99" },
@@ -84,6 +85,9 @@ const About = () => {
             <p className="text-sm text-muted-foreground mb-6 leading-relaxed">
               {t("about.formation.text3")}
             </p>
+            <p className="text-sm text-muted-foreground mb-6 leading-relaxed">
+              {t("about.formation.current")}
+            </p>
 
             {/* Connection steps - expandable */}
             <div className="space-y-3 mb-6">
@@ -104,6 +108,24 @@ const About = () => {
                       <span className="text-sm font-medium">{conn.label}</span>
                     </div>
                   </ExpandableCard>
+                </motion.div>
+              ))}
+              {[
+                { icon: MessageSquare, labelKey: "about.background.product" },
+                { icon: Landmark, labelKey: "about.background.fintech" },
+              ].map((tag, index) => (
+                <motion.div
+                  key={tag.labelKey}
+                  initial={{ opacity: 0, x: -20 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: (connections.length + index) * 0.1 }}
+                  className="p-3 rounded-lg bg-card/30 border border-border/30"
+                >
+                  <div className="flex items-center gap-3">
+                    <tag.icon className="w-4 h-4 text-primary flex-shrink-0" />
+                    <span className="text-sm font-medium">{t(tag.labelKey)}</span>
+                  </div>
                 </motion.div>
               ))}
             </div>

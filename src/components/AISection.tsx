@@ -81,6 +81,31 @@ const AISection = () => {
             </div>
           </motion.div>
 
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5 }}
+            className="mb-8"
+          >
+            <h3 className="font-semibold text-sm mb-4">{t("ai.practice.title")}</h3>
+            <ul className="space-y-3">
+              {[t("ai.practice.1"), t("ai.practice.2")].map((item, index) => (
+                <motion.li
+                  key={index}
+                  initial={{ opacity: 0, x: -10 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: index * 0.08 }}
+                  className="flex items-start gap-3"
+                >
+                  <CheckCircle2 className="w-4 h-4 text-primary flex-shrink-0 mt-0.5" />
+                  <span className="text-sm text-foreground/90">{item}</span>
+                </motion.li>
+              ))}
+            </ul>
+          </motion.div>
+
           {/* Principle cards - expandable */}
           <div className="grid md:grid-cols-3 gap-4 mb-10">
             {principleCards.map((card, index) => (

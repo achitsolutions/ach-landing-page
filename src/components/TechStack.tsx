@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { CheckCircle2, Zap, Headphones, BarChart3, Code2 } from "lucide-react";
+import { CheckCircle2, Zap, Headphones, BarChart3, Code2, Sparkles } from "lucide-react";
 import ExpandableCard from "@/components/ExpandableCard";
 
 const TechStack = () => {
@@ -137,6 +137,27 @@ const TechStack = () => {
                 </ExpandableCard>
               </motion.div>
             ))}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: toolCategories.length * 0.1 }}
+              className="glass-card rounded-xl p-5 group"
+            >
+              <div className="flex items-start mb-3">
+                <div className="w-10 h-10 rounded-lg bg-primary/10 border border-primary/20 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
+                  <Sparkles className="w-5 h-5 text-primary" />
+                </div>
+              </div>
+              <h4 className="font-semibold text-sm mb-2">{t("tech.tools.product")}</h4>
+              <div className="flex flex-wrap gap-2">
+                {t("tech.tools.product.items").split(", ").map((tool) => (
+                  <span key={tool} className="tech-badge text-xs !px-3 !py-1 font-mono">
+                    {tool}
+                  </span>
+                ))}
+              </div>
+            </motion.div>
           </div>
         </motion.div>
 
